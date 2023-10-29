@@ -12,29 +12,26 @@
 5. 마음에 안정을 줄 수 있는 음악감상
 
 ### 목차
-- [팀명 : 빨간약](#팀명--빨간약)
-- [프로젝트 이름 : 몽글몽글 - Spring Boot Project](#프로젝트-이름--몽글몽글--springboot-project-)
-  - [📚프로젝트 주제](#프로젝트-주제)
-  - [목차](#목차)
-  - [팀 구성](#팀-구성)
-  - [ERD구성](#erd구성)
-  - [Tools](#tools)
-  - [담당 작업](#담당-작업)
 <a href="https://github.com/NohEuijin/RedMedicine2/wiki/%EB%A9%94%EC%9D%B8%ED%8E%98%EC%9D%B4%EC%A7%80"> 
-    - [메인페이지 WIKI로 이동] </br>
+       - [메인페이지 WIKI로 이동] 
 </a>
+<br><br>
 <a href="https://github.com/NohEuijin/RedMedicine2/wiki/%EC%83%81%EB%8B%B4%EC%82%AC%EB%93%B1%EB%A1%9D"> 
-    - [상담사등록 WIKI로 이동]
+       - [상담사등록 WIKI로 이동]
 </a>
+<br><br>
 <a href="https://github.com/NohEuijin/RedMedicine2/wiki/%EC%83%81%EB%8B%B4%EC%82%AC%ED%94%84%EB%A1%9C%ED%95%84(%EB%AA%A9%EB%A1%9D%EB%B3%B4%EA%B8%B0)"> 
     - [상담사 프로필(목록) WIKI로 이동]
 </a>
+<br><br>
 <a href="https://github.com/NohEuijin/RedMedicine2/wiki/%EC%83%81%EB%8B%B4%EC%82%AC%ED%94%84%EB%A1%9C%ED%95%84(%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)"> 
     - [상담사 프로필(상세보) WIKI로 이동]
 </a>
+<br><br>
 <a href="https://github.com/NohEuijin/RedMedicine2/wiki/%EC%83%81%EB%8B%B4%EC%98%88%EC%95%BD-%ED%9A%8C%EC%9B%90%EA%B4%80%EB%A6%AC"> 
     - [상담 예약 회원 관리 WIKI로 이동]
 </a>
+<br><br>
 <a href="https://github.com/NohEuijin/RedMedicine2/wiki/%EC%A0%9C%ED%9C%B4%EB%93%B1%EB%A1%9D"> 
     - [제휴등록 WIKI로 이동]
 </a>
