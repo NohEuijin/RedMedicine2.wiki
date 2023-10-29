@@ -21,7 +21,7 @@
   - [Tools](#tools)
   - [담당 작업](#담당-작업)
 <a href="https://github.com/NohEuijin/RedMedicine2/wiki/%EB%A9%94%EC%9D%B8%ED%8E%98%EC%9D%B4%EC%A7%80"> 
-    - [메인페이지 WIKI로 이동]
+    - [메인페이지 WIKI로 이동] </br>
 </a>
 <a href="https://github.com/NohEuijin/RedMedicine2/wiki/%EC%83%81%EB%8B%B4%EC%82%AC%EB%93%B1%EB%A1%9D"> 
     - [상담사등록 WIKI로 이동]
