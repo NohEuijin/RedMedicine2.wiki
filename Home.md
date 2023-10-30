@@ -1,4 +1,4 @@
-## 팀명 : 빨간약👨‍⚕️ ( RedMedicine )
+## 팀명 : 빨간약💊 ( RedMedicine )
 
 ## 프로젝트 이름 : 몽글몽글🫧 ( SpringBoot Project )
 
