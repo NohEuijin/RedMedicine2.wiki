@@ -35,3 +35,12 @@
 <a href="https://github.com/NohEuijin/RedMedicine2/wiki/%EC%A0%9C%ED%9C%B4%EB%93%B1%EB%A1%9D"> 
 📄제휴등록 WIKI 이동
 </a>
+
+## 💡ERD구성
+
+<details open>
+<summary>ERD</summary>
+  
+  <a href='https://ifh.cc/v-H9Fj40' target='_blank'><img src='https://github.com/NohEuijin/RedMedicine2/assets/141835418/8ae36e93-5feb-4961-8c39-c3eb1c06b4b0' border='0'></a>
+
+</details>
